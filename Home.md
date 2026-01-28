@@ -53,7 +53,7 @@ Describes how a timestamp travels from the PLC to the receiving application thro
 JSON format published by MQTT Modules 
 Details the JSON format published by MQTT Modules
 MQTT Security Context
-Shows how to configure MQTT Engine and MQTT Transmission to use Ignitions Security Context to validate writes to tags from MQTT Engine to MQTT Transmission
+Transmission
 Cirrus Link Modules Sparkplug message topics and payloads
 Describes the contents of the Cirrus Link Modules Sparkplug message topics and payloads
 Using MQTT Modules in a UNS Architecture
